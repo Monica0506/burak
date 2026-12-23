@@ -1,17 +1,16 @@
-// TASK L: 
+// Shunday function yozing, u raqamlardan tashkil topgan array qabul qilsin va array ichidagi har bir raqam uchun raqamni ozi va hamda osha raqamni kvadratidan tashkil topgan object hosil qilib, hosil bolgan objectlarni array ichida qaytarsin.
+// MASALAN: getSquareNumbers([1, 2, 3]) return [{number: 1, square: 1}, {number: 2, square: 4}, {number: 3, square: 9}];
 
-// Shunday function yozing, u string qabul qilsin va string ichidagi hamma sozlarni chappasiga yozib va sozlar ketma-ketligini buzmasdan stringni qaytarsin.
-// MASALAN: reverseSentence("we like coding!") return "ew ekil gnidoc";
-function reverseSentence(str) {
-    let words = str.replace("!", "").split(" ");
-    let result = [];
+function getSquareNumbers(array) {
+    return array.map((num) => ({
+        number: num,
+        suqare: num * num
+    }))
 
-    for (let i = 0; i < words.length; i++) {
-        let reversed = words[i].split("").reverse().join("");
-        result.push(reversed);
-    }
-
-    return result.join(" ");
 }
 
-console.log(reverseSentence("we like coding"));
+
+console.log(getSquareNumbers([1, 2, 3]));
+
+
+
