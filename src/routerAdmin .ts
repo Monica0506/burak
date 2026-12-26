@@ -3,7 +3,7 @@ const routerAdmin = express.Router()
 import restaurantController from "./constrollers/restaurant.controller"
 
 
-routerAdmin.get('/admin', restaurantController.goHome)
+routerAdmin.get('/', restaurantController.goHome)
 
 
 routerAdmin.get('/login', restaurantController.getLogin)

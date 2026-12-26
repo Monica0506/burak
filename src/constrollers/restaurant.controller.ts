@@ -1,6 +1,6 @@
 import { Request, Response } from 'express';
 import { T } from "../libs/types/common";
-import routerAdmin from '../routerAdmin ';
+import routerAdmin from '../routerAdmin '
 
 const restaurantController: T = {};
 restaurantController.goHome = (req: Request, res: Response) => {
