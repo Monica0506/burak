@@ -10,3 +10,10 @@ naming standars
 
 
 */
+
+/** API eng kop ishlatiladigani:
+ * traditional API
+ * rest APi
+ * grphgl API
+
+ */
