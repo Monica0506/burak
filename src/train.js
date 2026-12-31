@@ -1,30 +1,16 @@
+// TASK P:
 
-// TASK O:
+// Parametr sifatida yagona object qabul qiladigan function yozing.
+// Qabul qilingan objectni nested array sifatida convert qilib qaytarsin
 
-// Shunday function yozing va u har xil qiymatlardan iborat array qabul qilsin.
-// Va array ichidagi sonlar yig'indisini hisoblab chiqgan javobni qaytarsin
-
-// MASALAN: calculateSumOfNumbers([10, "10", {son: 10}, true, 35]); return 45
-
-// Yuqoridagi misolda array tarkibida faqatgina ikkita yagona son mavjud bular 10 hamda 35
-// Qolganlari nested bo'lib yoki type'lari number emas.
+// MASALAN: objectToArray( {a: 10, b: 20}) return [['a', 10], ['b', 20]]
 
 
-function calculateSumOfNumbers(arr) {
-    let sum = 0;
-
-    for (let i = 0; i < arr.length; i++) {
-        if (typeof arr[i] === "number") {
-            sum += arr[i];
-        }
-    }
-
-    return sum;
+function objectToArray(obj) {
+    return Object.entries(obj);
 }
 
-console.log(calculateSumOfNumbers([10, "10", { son: 10 }, true, 35]));
-
-
+console.log(objectToArray({ a: 10, b: 20 }));
 
 
 
