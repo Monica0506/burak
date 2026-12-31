@@ -13,7 +13,10 @@ export enum Message {
     SOMETHING_WENT_WRONG = "something went wrong",
     NO_DATA_FOUND = "no data is found",
     CREATE_FAILED = "create is failed",
-    UPDATE_FAILED = "update is failed"
+    UPDATE_FAILED = "update is failed",
+    NO_MEMBERNICK = "No member with this nickname!",
+    USED_NICK_PHONE = "you are inserting already used nick or phone!",
+    WRONG_PASSWORD = "wrong password , please try again!"
 }
 class Errors extends Error {
     public code: HttpCode;
