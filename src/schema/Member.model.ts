@@ -42,7 +42,7 @@ const memberSchema = new Schema({
 
     },
 
-    memberDecs: {
+    memberDesc: {
         type: String,
 
     },
