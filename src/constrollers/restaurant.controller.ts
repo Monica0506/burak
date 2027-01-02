@@ -14,14 +14,6 @@ restaurantController.goHome = (req: Request, res: Response) => {
     } catch (err) { console.log('Error, goHome:', err) }
 }
 
-restaurantController.getLogin = (req: Request, res: Response) => {
-
-    try {
-        console.log("Login page")
-
-        res.send("Login page")
-    } catch (err) { console.log('Error, getLogin:', err) }
-}
 
 restaurantController.getSignup = (req: Request, res: Response) => {
 
@@ -31,22 +23,15 @@ restaurantController.getSignup = (req: Request, res: Response) => {
     } catch (err) { console.log('Error, getSignup:', err) }
 }
 
-restaurantController.processLogin = async (req: Request, res: Response) => {
+
+
+restaurantController.getLogin = (req: Request, res: Response) => {
 
     try {
-        console.log("processLogin")
-        console.log("body:", req.body)
-        const input: LoginInput = req.body
+        console.log("Login page")
 
-        const memberService = new MemberService()
-        const result = await memberService.processLogin(input)
-
-        res.send(result)
-
-    } catch (err) {
-        console.log('Error, :processLogin', err)
-        res.send(err)
-    }
+        res.send("Login page")
+    } catch (err) { console.log('Error, getLogin:', err) }
 }
 
 
@@ -70,6 +55,30 @@ restaurantController.processSignup = async (req: Request, res: Response) => {
         res.send(err)
     }
 }
+
+
+
+
+
+restaurantController.processLogin = async (req: Request, res: Response) => {
+
+    try {
+        console.log("processLogin")
+        console.log("body:", req.body)
+        const input: LoginInput = req.body
+
+        const memberService = new MemberService()
+        const result = await memberService.processLogin(input)
+
+        res.send(result)
+
+    } catch (err) {
+        console.log('Error, :processLogin', err)
+        res.send(err)
+    }
+}
+
+
 
 
 

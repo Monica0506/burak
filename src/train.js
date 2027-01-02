@@ -17,7 +17,6 @@ console.log(objectToArray({ a: 10, b: 20 }));
 
 
 
-
 /*
 Prpject standards:
 Logging standards
